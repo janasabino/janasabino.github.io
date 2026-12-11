@@ -10,7 +10,7 @@ tools:
   - Canva
 weight: 2
 show_preview_image: false
-draft: false
+draft: true
 ---
 
 {{< canva src="https://www.canva.com/design/DAHWgbcTtak/6T7DyIRGivWQfBJZ4Eh3tg/view?embed" >}}
