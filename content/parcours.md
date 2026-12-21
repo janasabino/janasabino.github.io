@@ -5,7 +5,7 @@ description: "Expériences professionnelles, certifications et formation."
 
 Mon parcours relie trois fils conducteurs : la pédagogie, le langage et les technologies numériques.
 
-De l’enseignement au traitement automatique des langues, puis à l’ingénierie pédagogique, j’ai progressivement construit un profil à l’intersection de la pédagogie et de l’intelligence artificielle.
+De l’enseignement au NLP, puis à l’ingénierie pédagogique, j’ai progressivement construit un profil à la croisée de la pédagogie, de l’intelligence artificielle et de la data science.
 
 ## Expériences professionnelles
 
@@ -14,15 +14,28 @@ De l’enseignement au traitement automatique des langues, puis à l’ingénier
 ### CetteFamille
 
 **Assistante de formation et ingénierie pédagogique**  
-*Depuis janvier 2026 · Paris*
+*Depuis janvier 2026 · Paris · Alternance (fin de contrat prévue le 22 janvier 2027)*
 
-Conception et suivi de formations à destination des équipes accompagnant des personnes âgées en habitat partagé.
+Conception, production et suivi de dispositifs de formation destinés aux professionnels accompagnant des personnes âgées en habitat partagé.
 
-- Conception de parcours, scénarios pédagogiques et ressources digitales
-- Intégration des contenus dans le LMS Lumen Kaïssa, conception des évaluations et suivi des apprenants
-- Conception, organisation et animation de formations à destination des équipes internes et des formateurs
-- Coordination opérationnelle des actions de formation, en lien avec les formateurs et les prestataires
-- Suivi administratif, logistique et qualité des actions de formation
+**Ingénierie pédagogique et digital learning**
+
+- Analyse des besoins de formation à partir d’observations de terrain et d’échanges avec les équipes.
+- Élaboration du cahier des charges et définition de la progression pédagogique d’un parcours de microlearning consacré aux troubles cognitifs.
+- Création d’un univers narratif, scénarisation pédagogique et rédaction de storyboards.
+- Conception et production de ressources pédagogiques adaptées à une consultation sur mobile, intégrant des mises en situation professionnelles, des activités interactives et des évaluations formatives.
+- Intégration des contenus dans le LMS Lumen Kaïssa, vérification du fonctionnement des modules et suivi des apprenants.
+
+**Gestion de projets et amélioration continue**
+
+- Planification et suivi de la production pédagogique dans Asana, coordination des validations métier et pédagogiques.
+- Organisation de tests utilisateurs, analyse des retours et ajustement des contenus et des modalités pédagogiques.
+- Conception, organisation et animation de formations à destination des équipes internes et des formateurs.
+
+**Coordination et qualité de la formation**
+
+- Coordination opérationnelle des actions de formation avec les formateurs et les prestataires, suivi administratif et logistique.
+- Contribution à la démarche qualité Qualiopi, notamment à la préparation de l’audit, à la formalisation des procédures et à la structuration des éléments de preuve.
 
 </div>
 

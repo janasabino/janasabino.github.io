@@ -1,7 +1,7 @@
 ---
 title: "Projets"
 layout: "hub"
-description: "Découvrez mes projets en ingénierie pédagogique, outils numériques et intelligence artificielle."
+description: "Découvrez mes réalisations en ingénierie pédagogique, mes ressources méthodologiques et mes expérimentations en NLP, intelligence artificielle et Learning Analytics."
 
 cards:
   - title: "Études de cas"

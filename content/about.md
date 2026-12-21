@@ -1,6 +1,6 @@
 ---
 title: "À propos"
-description: "Un parcours entre enseignement, intelligence artificielle et ingénierie pédagogique"
+description: "Un parcours à la croisée de la pédagogie, du langage et de la data science"
 layout: "about"
 email: "janasabino@gmail.com"
 linkedin: "https://www.linkedin.com/in/janasabino/"
@@ -10,7 +10,7 @@ Mon parcours m’a menée de l’enseignement à l’intelligence artificielle �
 
 Ce qui m’intéresse avant tout, c’est de partir d’un besoin ou d’une difficulté d’apprentissage pour concevoir une réponse pédagogique adaptée au contexte, aux objectifs et aux usages.
 
-Aujourd’hui, j’explore notamment les liens entre pédagogie et intelligence artificielle, sans perdre de vue une question essentielle : **qu’est-ce qui aide réellement à apprendre ?**
+Aujourd’hui, j’explore notamment les apports du NLP, de l’intelligence artificielle et du Learning Analytics à la formation, sans perdre de vue une question essentielle : **qu’est-ce qui aide réellement à apprendre ?**
 
 Ce portfolio rassemble des projets, des expérimentations et des réflexions qui témoignent de cette démarche. Pour la manière de structurer et de présenter mes projets, je me suis notamment inspirée du portfolio d’[Amos Glenn](https://amosglenn.com/), en particulier de son approche qui part du problème et du besoin avant de mettre l’outil au premier plan.
 

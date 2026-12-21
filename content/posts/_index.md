@@ -15,4 +15,4 @@ cards:
     url: "/posts/decryptages-demonstrations/"
 ---
 
-Un espace pour analyser des problématiques d'apprentissage, réfléchir aux pratiques et explorer des pistes en ingénierie pédagogique et intelligence artificielle.
+Un espace pour analyser des problématiques d’apprentissage, questionner les pratiques pédagogiques et explorer les apports de l’intelligence artificielle, du NLP et de la data science à la formation.
