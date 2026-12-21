@@ -17,10 +17,7 @@ De l’enseignement au NLP, puis à l’ingénierie pédagogique, j’ai progres
 *Depuis janvier 2026 · Paris · Alternance (fin de contrat prévue le 22 janvier 2027)*
 
 Conception, production et suivi de dispositifs de formation destinés aux professionnels accompagnant des personnes âgées en habitat partagé.
-
-
-
-
+\
 **Ingénierie pédagogique et digital learning**
 
 - Analyse des besoins de formation à partir d’observations de terrain et d’échanges avec les équipes.
