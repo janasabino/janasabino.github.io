@@ -18,7 +18,7 @@ De l’enseignement au NLP, puis à l’ingénierie pédagogique, j’ai progres
 
 Conception, production et suivi de dispositifs de formation destinés aux professionnels accompagnant des personnes âgées en habitat partagé.
 
-**Ingénierie pédagogique et digital learning**
+#### Ingénierie pédagogique et digital learning
 
 - Analyse des besoins de formation à partir d’observations de terrain et d’échanges avec les équipes.
 - Élaboration du cahier des charges et définition de la progression pédagogique d’un parcours de microlearning consacré aux troubles cognitifs.
@@ -26,13 +26,13 @@ Conception, production et suivi de dispositifs de formation destinés aux profes
 - Conception et production de ressources pédagogiques adaptées à une consultation sur mobile, intégrant des mises en situation professionnelles, des activités interactives et des évaluations formatives.
 - Intégration des contenus dans le LMS Lumen Kaïssa, vérification du fonctionnement des modules et suivi des apprenants.
 
-**Gestion de projets et amélioration continue**
+#### Gestion de projets et amélioration continue
 
 - Planification et suivi de la production pédagogique dans Asana, coordination des validations métier et pédagogiques.
 - Organisation de tests utilisateurs, analyse des retours et ajustement des contenus et des modalités pédagogiques.
 - Conception, organisation et animation de formations à destination des équipes internes et des formateurs.
 
-**Coordination et qualité de la formation**
+#### Coordination et qualité de la formation
 
 - Coordination opérationnelle des actions de formation avec les formateurs et les prestataires, suivi administratif et logistique.
 - Contribution à la démarche qualité Qualiopi, notamment à la préparation de l’audit, à la formalisation des procédures et à la structuration des éléments de preuve.
