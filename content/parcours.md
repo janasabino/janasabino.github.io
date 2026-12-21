@@ -18,7 +18,8 @@ De l’enseignement au NLP, puis à l’ingénierie pédagogique, j’ai progres
 
 Conception, production et suivi de dispositifs de formation destinés aux professionnels accompagnant des personnes âgées en habitat partagé.
 
-<br>
+
+
 
 **Ingénierie pédagogique et digital learning**
 
